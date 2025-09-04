@@ -1,9 +1,9 @@
-# AI-Ticket-Assistant - ChaiCode
+# SmartGov AI-Ticket-Assistant 
 
 Welcome to the AI-Powered Ticket Management System!
 This course is a part of Chaicode youtube video series. This project is a web application that uses AI to automatically categorize, prioritize, and assign support tickets to the most appropriate moderators.
 
-# AI-Powered Ticket Management System
+# SmartGov AI-Powered Ticket Management System
 
 A smart ticket management system that uses AI to automatically categorize, prioritize, and assign support tickets to the most appropriate moderators.
 
@@ -204,10 +204,6 @@ A smart ticket management system that uses AI to automatically categorize, prior
 - `jsonwebtoken`: ^9.0.2
 - `mongoose`: ^8.13.2
 - `nodemailer`: ^6.10.1
-
-## 🤝 Contributing
-
-we don't accept contributions for this project, as this is a part of a video and code files needs to given as it is.
 
 ## 🙏 Acknowledgments
 
